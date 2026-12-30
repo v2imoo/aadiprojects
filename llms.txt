@@ -1,45 +1,47 @@
 # Aadi Projects
 
-> An advisory and investment firm working with owners, founders and leadership teams across India and the United States. Consulting strengthens companies, Capital prepares them for investment, sale or succession, and Cofoundry develops new companies with founders and industry partners.
+> An advisory and investment firm that also builds companies, working with owners, founders and leadership teams in India and the United States. Consulting strengthens companies, Capital prepares them for investment, sale or succession, and Cofoundry develops new companies with founders and industry partners.
 
 Aadi Projects is a trade name of AADI Projects LLC, a California limited liability company, USA. It is led by Komal Vijay, Founder and Managing Partner, and Vijay, Managing Partner. Capital Advisory and Principal Investing are separate activities. Legal, tax, audit and regulated securities work is undertaken by qualified firms appointed by the client.
 
 ## The Firm
-- [Home](https://www.aadiprojects.com/): Aadi Projects is an advisory and investment firm that helps owners, founders and leaders in India and the US strengthen, fund and build companies.
-- [The Firm](https://www.aadiprojects.com/company/): Aadi Projects brings advisory, investment and company building together under one partnership, serving clients in India and the United States.
+- [Home](https://www.aadiprojects.com/): Aadi Projects advises, invests in and builds companies, working with owners, founders and leadership teams in India and the United States.
+- [The Firm](https://www.aadiprojects.com/company/): Aadi Projects works with owners, founders and leadership teams in India and the United States through three businesses: Consulting, Capital and Cofoundry.
 - [Leadership](https://www.aadiprojects.com/company/leadership/): Our managing partners bring together finance, executive leadership and entrepreneurship. They lead the firm and its client relationships.
-- [Experience](https://www.aadiprojects.com/experience/): Our partners bring experience gained in leadership, investment and entrepreneurship, before and alongside their work at Aadi Projects.
-- [How We Work](https://www.aadiprojects.com/how-we-work/): Our relationships are led by partners and shaped around the decisions that matter most to the client.
+- [Experience](https://www.aadiprojects.com/experience/): Our partners have worked in investment banking, social finance, executive leadership and business ownership.
+- [How We Work](https://www.aadiprojects.com/how-we-work/): We begin with a conversation, continue with a short review and agree the scope, team and fees in writing.
 - [Careers](https://www.aadiprojects.com/company/careers/): We welcome people who are curious, considered and committed to excellence. Our work offers direct exposure to owners, executives and new companies.
-- [Contact](https://www.aadiprojects.com/contact/): We welcome enquiries from owners, founders, investors and leadership teams. A partner will review your message and respond.
+- [Contact](https://www.aadiprojects.com/contact/): Tell us about your company and the decision you are considering. A partner will read your message and respond.
+- [Whom We Serve](https://www.aadiprojects.com/who-we-serve/): We work with owners, founders, executives and investors. Choose the situation closest to yours to see where we begin and what you receive.
 
 ## Consulting
-- [Consulting](https://www.aadiprojects.com/consulting/): We advise leaders on their most important choices and work with them to realise the results across strategy, operations, organisation and growth.
-- [Operations](https://www.aadiprojects.com/consulting/operations/): We help leadership teams establish the management rhythm, processes and accountability that allow a growing company to perform consistently.
-- [Organisation & People](https://www.aadiprojects.com/consulting/organisation-people/): We help companies align structure, leadership and culture with their strategy, and guide people through the change that follows.
-- [Market Entry](https://www.aadiprojects.com/consulting/market-entry/): We advise companies expanding between India and the United States, from the first strategic decision to an established local business.
-- [Strategy](https://www.aadiprojects.com/consulting/strategy/): We help boards, owners and executives decide where to compete, what to prioritise and how to allocate resources with conviction.
-- [New Business Building](https://www.aadiprojects.com/consulting/new-business/): We help established companies create new businesses, from the first proposition to an operation ready to scale.
-- [Marketing, Sales & Pricing](https://www.aadiprojects.com/consulting/marketing-sales-pricing/): We help companies sharpen their position, professionalise sales and price according to the value they provide.
-- [Deals & Integration](https://www.aadiprojects.com/consulting/deals-integration/): We provide commercial and operating judgement before a transaction, and support leadership in realising its value afterwards.
-- [Change & Recovery](https://www.aadiprojects.com/consulting/change-recovery/): We help leadership restore performance, protect value and guide companies through periods of significant change.
-- [Family Business](https://www.aadiprojects.com/consulting/family-business/): We advise family enterprises on ownership, governance, leadership and succession, with care for both the business and the family.
-- [AI at Work](https://www.aadiprojects.com/consulting/ai-at-work/): We help leadership decide where AI can improve performance, redesign the work around it and establish responsible use.
-- [Risk & Resilience](https://www.aadiprojects.com/consulting/risk-resilience/): We help boards and executives understand their most significant risks, strengthen continuity and make confident decisions in uncertain conditions.
+- [Consulting](https://www.aadiprojects.com/consulting/): We help founder-led, family-owned and mid-market companies plan succession, improve operations, adopt new technology and enter new markets.
+- [Operations](https://www.aadiprojects.com/consulting/operations/): We help companies run without waiting for one person, by establishing the rhythm, decision rights and accountability that growth demands.
+- [Organisation & People](https://www.aadiprojects.com/consulting/organisation-people/): We make new structures, roles and technology work in daily practice, and guide people through the change that follows.
+- [Market Entry](https://www.aadiprojects.com/consulting/market-entry/): We help established companies win their first real customers or suppliers between India and the United States.
+- [Strategy](https://www.aadiprojects.com/consulting/strategy/): We help leaders identify the assumptions their strategy depends on, make clear choices and act when the facts change.
+- [New Business Building](https://www.aadiprojects.com/consulting/new-business/): We help established companies learn whether customers will pay before they invest, then build what has been proven.
+- [Marketing, Sales & Pricing](https://www.aadiprojects.com/consulting/marketing-sales-pricing/): We help companies win better customers at a better price, through a clear position and a disciplined sales process.
+- [Deals & Integration](https://www.aadiprojects.com/consulting/deals-integration/): We bring commercial judgement before a transaction, and help keep the customers, people and value that justified it.
+- [Change & Recovery](https://www.aadiprojects.com/consulting/change-recovery/): We help leadership stabilise the business first and then renew it, through difficult decisions and constructive dialogue with lenders.
+- [Family Business](https://www.aadiprojects.com/consulting/family-business/): We help families decide who will lead next, and make that decision work for the company and for the family.
+- [AI at Work](https://www.aadiprojects.com/consulting/ai-at-work/): We turn AI that has been bought into work that has changed, with clear roles, responsible use and measured results.
+- [Risk & Resilience](https://www.aadiprojects.com/consulting/risk-resilience/): We help boards and executives know which risks matter most, who will act and what happens in the first hours.
 
 ## Capital
-- [Capital](https://www.aadiprojects.com/capital/): We advise owners on the decisions that shape ownership and growth. Separately, we invest our own capital in selected companies.
-- [Capital Advisory](https://www.aadiprojects.com/capital/advisory/): We guide owners and leadership teams through funding, sale and succession, from the first strategic question to completion.
+- [Capital](https://www.aadiprojects.com/capital/): We advise owners on funding, sale and succession. Separately, we invest our own capital in selected companies.
+- [Capital Advisory](https://www.aadiprojects.com/capital/advisory/): We prepare owners to face investors or buyers with evidence and confidence, and remain beside them through negotiation and completion.
 - [Principal Investing](https://www.aadiprojects.com/capital/investing/): We invest our own capital in selected companies, working with owners and management to support long-term development.
 
 ## Cofoundry
-- [Cofoundry](https://www.aadiprojects.com/cofoundry/): We work with founders and industry partners to turn well-founded ideas into independent companies.
-- [Chief Navigators](https://www.aadiprojects.com/cofoundry/chief-navigators/): Chief Navigators supports leaders and leadership teams through periods of transition, with attention to the human side of change.
-- [TeamBeam Outings](https://www.aadiprojects.com/cofoundry/teambeam/): TeamBeam Outings designs company offsites, leadership retreats and shared experiences for teams in India and the United States.
-- [Errored Coin](https://www.aadiprojects.com/cofoundry/errored-coin/): Errored Coin studies businesses and assets under pressure, identifies the value that remains and sets out the paths by which it can be restored.
-- [WeFight Autonomy](https://www.aadiprojects.com/cofoundry/wefight-autonomy/): WeFight Autonomy, found at wefight.ai, brings together AI, Physical AI and Robotics to develop machines that can understand a place, move through it and…
+- [Cofoundry](https://www.aadiprojects.com/cofoundry/): We help turn proven ideas into independent companies, from first customers to a full team.
+- [Chief Navigators](https://www.aadiprojects.com/cofoundry/chief-navigators/): Chief Navigators is a private adviser to senior leaders when the stakes are high: a new role, a wider mandate or a demanding year.
+- [TeamBeam Outings](https://www.aadiprojects.com/cofoundry/teambeam/): TeamBeam Outings designs and hosts time together that repairs, resets or strengthens a team, for companies in India and the United States.
+- [Errored Coin](https://www.aadiprojects.com/cofoundry/errored-coin/): Errored Coin helps owners, investors and lenders understand what went wrong in a business, what can be saved and what to do next.
+- [WeFight Autonomy](https://www.aadiprojects.com/cofoundry/wefight-autonomy/): WeFight Autonomy, at wefight.ai, develops machines that can understand a place, move through it and carry out useful work where people should not have to…
 - [WeFight Cybersecurity](https://www.aadiprojects.com/cofoundry/wefight-cybersecurity/): WeFight Cybersecurity, found at wefight.si, develops protection for AI, Physical AI and Robotics, individually and as connected systems.
-- [Women Founders](https://www.aadiprojects.com/for-founders/women-founders/): As a woman-founded firm, we support women who are building, funding and leading companies with preparation, perspective and access to experience.
+- [Women Founders](https://www.aadiprojects.com/for-founders/women-founders/): We help women who are building, funding and leading companies to prepare for investors, win customers and grow. Aadi Projects is itself a woman-founded firm.
+- [For Founders](https://www.aadiprojects.com/for-founders/): We work with founders in India and the United States to secure first customers, choose the right funding and scale with discipline.
 
 ## Perspectives
 - [Perspectives](https://www.aadiprojects.com/company/perspectives/): Our partners write about leadership, ownership, investment and the practice of building companies.
