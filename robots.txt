@@ -1,8 +1,6 @@
-# Aadi Projects — robots.txt
 User-agent: *
 Allow: /
 
-# AI assistants & AI search crawlers are welcome to index this site
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot

@@ -1,31 +1,87 @@
 # Aadi Projects
 
-> Aadi Projects is a consulting and capital firm that builds, funds, and launches companies across the India–US corridor. It operates three arms under one entity: Consulting (advise and build the working thing), Capital (fee-based advisory plus principal investing, separated by a firewall), and Cofoundry (a venture studio that co-founds and owns companies). Positioning: "Consulting + Capital = Cofoundry." Tagline: "We build what we advise."
+> A full-service, partner-led boutique working across India and the US. Consulting helps companies change, Capital prepares them for money or invests the firm’s own, and Cofoundry builds ventures. Consulting + Capital = Cofoundry.
 
-## About
-Aadi Projects removes the seams between advice, capital, and building. The same firm can advise a company, prepare and fund a raise, and co-found a venture — one accountable relationship across the India–US corridor. It presents itself without logo walls, AUM, or headcount; the credibility is in the thesis, method, and work. Four operating ventures prove the model: Chief Navigators, TeamBeam (India + USA), WeFight, and Errored Coin. Single contact: team@aadiprojects.com.
+Led by Komal Vijay (Founder and Managing Partner) and Vijay (Managing Partner). Aadi Projects does not build software for clients and does not give legal, tax, audit or investment advice to the public. Fees are discussed privately. Paid advice and investing are kept separate.
 
 ## Consulting
-- [Consulting](https://www.aadiprojects.com/consulting): Advise and build — 14 service lines in four groups.
-- [Build](https://www.aadiprojects.com/consulting/build): Digital/Data/AI, Innovation, Operations.
-- [People](https://www.aadiprojects.com/consulting/people): Organisation & People, Transformation, Family Business.
-- [Growth](https://www.aadiprojects.com/consulting/growth): Marketing/Sales/Customer, Cost/Pricing/Revenue.
-- [Strategy & Counsel](https://www.aadiprojects.com/consulting/strategy-counsel): Strategy, Corporate Finance, M&A, Risk, Market Entry, Sustainability.
+- [Consulting](https://www.aadiprojects.com/consulting): We help companies enter new markets, run better and organise their people for what comes next. Partners do the work and stay until your team can carry it.
+- [Market Entry](https://www.aadiprojects.com/consulting/market-entry): We help Indian companies win in the US, and US companies buy, sell or set up in India.
+- [Operations](https://www.aadiprojects.com/consulting/operations): We take out the delay, cost and confusion that build up as a company grows.
+- [Organisation & People](https://www.aadiprojects.com/consulting/organisation-people): We set up the roles, decisions and habits your business needs now, and stay until they are normal.
+- [Strategy](https://www.aadiprojects.com/consulting/strategy): We help leaders choose what matters, stop what does not, and begin.
+- [Family Business](https://www.aadiprojects.com/consulting/family-business): We help business families hand over control, share decisions and keep both the family and the company well.
+- [AI at Work](https://www.aadiprojects.com/consulting/ai-at-work): We help you choose where AI belongs, settle who owns it, change the roles and measure the result.
+- [Marketing, Sales & Pricing](https://www.aadiprojects.com/consulting/marketing-sales-pricing): We help good companies explain themselves, sell with confidence and stop giving value away.
+- [New Business Building](https://www.aadiprojects.com/consulting/new-business): We help established companies and founders test, shape and launch something new without risking what already works.
+- [Change & Recovery](https://www.aadiprojects.com/consulting/change-recovery): We run difficult change with you, and help companies that have lost margin or momentum find their footing again.
+- [Deals & Integration](https://www.aadiprojects.com/consulting/deals-integration): Business judgement before a purchase, partnership or sale, and practical help after it, when the promised value has to appear.
+- [Risk & Resilience](https://www.aadiprojects.com/consulting/risk-resilience): We help you find the few risks that could truly hurt you, prepare for them, and build a business that lasts.
 
 ## Capital
-- [Capital](https://www.aadiprojects.com/capital): Advisory and principal capital, separated by a firewall.
-- [Capital Services](https://www.aadiprojects.com/capital/capital-services): Readiness, financial engineering, narrative, sell-side diligence, structuring, investor matchmaking, transaction execution.
-- [Investing](https://www.aadiprojects.com/capital/investing): Principal positions — solopreneurs, early-stage, mid-market, family-business transition, distressed/turnaround, special situations, structures.
+- [Capital](https://www.aadiprojects.com/capital): Two separate arms. Capital Services prepares you to raise, sell or bring in a partner. Investing puts our own money behind a few companies we believe in.
+- [Capital Services](https://www.aadiprojects.com/capital/capital-services): We help you choose the right money, get ready for hard questions and finish the deal well. We act only for you.
+- [Capital Readiness](https://www.aadiprojects.com/capital/capital-services/capital-readiness): We find what an investor would question, and help you fix it before the meeting that matters.
+- [Investor Introductions](https://www.aadiprojects.com/capital/capital-services/investor-introductions): We help you decide who should hear your story, in what order and why they would care.
+- [Selling & Transition](https://www.aadiprojects.com/capital/capital-services/selling-transition): We prepare owners and companies for a sale, a partner, a merger or a handover.
+- [Structuring & Closing](https://www.aadiprojects.com/capital/capital-services/structuring-closing): We help you understand the terms, weigh the options and keep the deal moving until it is done.
+- [Investing](https://www.aadiprojects.com/capital/investing): We invest our own money in companies we understand, where our help matters as much as the cash.
+- [Family-Business Transition](https://www.aadiprojects.com/capital/investing/family-business-transition): We consider investing when a good family business changes hands and wants a partner who will respect it.
+- [Distressed & Turnaround](https://www.aadiprojects.com/capital/investing/distressed-turnaround): We look closely at companies others have given up on, and back the ones that can recover.
+- [Financial Model & Value](https://www.aadiprojects.com/capital/capital-services/financial-engineering): We help you build the model behind a raise or a sale, test it hard and understand what your company may be worth.
+- [Investment Story](https://www.aadiprojects.com/capital/capital-services/investment-narrative): The plan, the presentation and the reasons that help the right investor understand your company quickly.
+- [Diligence Preparation](https://www.aadiprojects.com/capital/capital-services/sell-side-dd): We look at your company the way a careful buyer or investor will, so that nothing important surprises you later.
+- [Impact Finance](https://www.aadiprojects.com/capital/capital-services/impact-finance): For social enterprises, foundations, NGOs and companies whose work must show a financial result and a human one.
+- [How We Decide](https://www.aadiprojects.com/capital/investing/thesis): We do not begin with a sector or a stage. We begin with whether we understand, believe and can help.
+- [Solo Founders & Creators](https://www.aadiprojects.com/capital/investing/solopreneurs): We back a few exceptional individuals and very small teams with paying customers and a clear advantage.
+- [Early-Stage Companies](https://www.aadiprojects.com/capital/investing/early-stage): We invest early where our work can change the result, and we stay involved after the money arrives.
+- [Established Companies](https://www.aadiprojects.com/capital/investing/mid-market): We invest in profitable mid-sized companies where growth, a new market or a partner could open the next chapter.
+- [Special Situations](https://www.aadiprojects.com/capital/investing/special-situations): We look at opportunities that do not fit a normal category, where patience and good structure can release value.
+- [How We Structure](https://www.aadiprojects.com/capital/investing/structures): Shares, loans, a mixture or work in return for ownership. We choose what suits the situation and write it plainly.
 
 ## Cofoundry
-- [Cofoundry](https://www.aadiprojects.com/cofoundry): The venture studio — co-found, build, and back companies.
-- Ventures: [Chief Navigators](https://www.aadiprojects.com/cofoundry/chief-navigators), [TeamBeam](https://www.aadiprojects.com/cofoundry/teambeam), [WeFight](https://www.aadiprojects.com/cofoundry/wefight), [Errored Coin](https://www.aadiprojects.com/cofoundry/errored-coin).
+- [Cofoundry](https://www.aadiprojects.com/cofoundry): Cofoundry is where our Consulting and Capital work meet. We create ventures in very different fields, and help own and run them.
+- [How We Build](https://www.aadiprojects.com/cofoundry/how-we-build): How we test an idea, build it with a founder and decide whether it should live.
+- [Chief Navigators](https://www.aadiprojects.com/cofoundry/chief-navigators): Chief Navigators supports leaders and teams through change, on the human side of the work.
+- [TeamBeam Outings](https://www.aadiprojects.com/cofoundry/teambeam): TeamBeam Outings designs company offsites, retreats and team experiences for teams in India and the US.
+- [Errored Coin](https://www.aadiprojects.com/cofoundry/errored-coin): Errored Coin studies businesses and assets in trouble, and finds what can still be saved.
+- [Build](https://www.aadiprojects.com/cofoundry/build): We help turn a proven problem into a company: the offer, the first team, the first customers and the rules between the partners.
+- [Grow](https://www.aadiprojects.com/cofoundry/grow): Once a venture has customers, we help it hire, sell, deliver and prepare for capital without losing its character.
+- [WeFight Autonomy](https://www.aadiprojects.com/cofoundry/wefight-autonomy): WeFight Autonomy brings AI, Physical AI and Robotics together in one discipline: machines that understand a place, move through it and do useful work…
+- [WeFight Cybersecurity](https://www.aadiprojects.com/cofoundry/wefight-cybersecurity): WeFight Cybersecurity works on protecting AI, Physical AI and Robotics, each on its own and all three together. Defence is its first field.
 
 ## For Founders
-- [For Founders](https://www.aadiprojects.com/for-founders): Readiness, Raise-Ready, Scale, Women Founders.
+- [For Founders](https://www.aadiprojects.com/for-founders): We help founders prove the idea, choose the right money and grow without breaking what works.
+- [Readiness](https://www.aadiprojects.com/for-founders/readiness): Before you raise or hire, find out whether the problem is worth solving and who will buy the answer.
+- [Raise-Ready](https://www.aadiprojects.com/for-founders/raise-ready): There are at least seven ways to fund growth. We help you find the right one and prepare for it.
+- [Scale](https://www.aadiprojects.com/for-founders/scale): After a raise or a jump in sales, we help you hire, spend and deliver in the right order.
+- [Women Founders](https://www.aadiprojects.com/for-founders/women-founders): We are a woman-founded firm. We pay deliberate attention to founders who are often asked harder questions and offered fewer introductions.
 
-## The Firm
-- [Client Experience](https://www.aadiprojects.com/client-experience) · [Company](https://www.aadiprojects.com/company) · [Contact](https://www.aadiprojects.com/contact)
+## Client Experience
+- [Client Experience](https://www.aadiprojects.com/client-experience): Clear start, steady contact, honest news and a proper finish.
+- [How We Start](https://www.aadiprojects.com/client-experience/how-we-start): Four steps, with a chance to stop at each one.
+- [Example Situations](https://www.aadiprojects.com/client-experience/example-situations): These are invented examples, not past clients. They show how we would approach a problem like yours.
+- [Partners](https://www.aadiprojects.com/client-experience/partners): We stay small and work with specialist firms when a problem needs them.
+- [Ways to Work With Us](https://www.aadiprojects.com/client-experience/engagement-models): Five ways to bring us in. The same partner stays with you, even when the arrangement changes.
+- [After the Work & Our Circle](https://www.aadiprojects.com/client-experience/support): Continued support from the people who know your business, and a small private circle of founders and leaders.
+
+## Company
+- [Company](https://www.aadiprojects.com/company): Aadi Projects was founded by Komal Vijay to close the distance between good advice and a finished result.
+- [Leadership](https://www.aadiprojects.com/company/leadership): Aadi Projects is led by Komal Vijay and Vijay. When you work with us, you work with them.
+- [Perspectives](https://www.aadiprojects.com/company/perspectives): Eight in-depth pieces from the partners. Each ends with something you can use on Monday.
+- [Careers](https://www.aadiprojects.com/company/careers): We are a small firm. We look for people who finish things, tell the truth and enjoy hard problems.
+- [Komal Vijay](https://www.aadiprojects.com/company/leadership/komal-vijay): Komal Vijay founded Aadi Projects and leads the firm. Her work joins investment banking, social finance and more than a decade of building businesses of…
+- [Vijay](https://www.aadiprojects.com/company/leadership/vijay): Vijay brings chief-of-staff experience to every part of our consulting work: helping leaders decide, and making sure the decision becomes real.
+- [When everything comes back to you](https://www.aadiprojects.com/company/perspectives/everything-comes-back-to-you): Owners rarely choose to become the bottleneck. They become one by being good at their job.
+- [The tool arrived. The work did not change.](https://www.aadiprojects.com/company/perspectives/tool-arrived-work-did-not-change): Buying AI is quick. Deciding who does what now is the real project.
+- [The best first investor is often a customer](https://www.aadiprojects.com/company/perspectives/first-investor-is-a-customer): Before you give away part of your company, find out who would pay you today.
+- [The handover nobody starts](https://www.aadiprojects.com/company/perspectives/handover-nobody-starts): Every family knows the conversation is needed. Each person is waiting for someone else to begin.
+- [The first eighteen months in a new country](https://www.aadiprojects.com/company/perspectives/first-eighteen-months): The company is registered, the photograph is taken, and then the difficult part begins.
+- [Where decisions get lost](https://www.aadiprojects.com/company/perspectives/where-decisions-get-lost): Most organisations do not lack decisions. They lose them on the way to Monday.
+- [When the questions are harder](https://www.aadiprojects.com/company/perspectives/harder-questions): Two founders walk into the same room and are asked about different things.
+- [Reading trouble early](https://www.aadiprojects.com/company/perspectives/reading-trouble-early): Companies rarely fail suddenly. They fail slowly, in front of people who were too polite to say so.
+- [Our Story](https://www.aadiprojects.com/company/about): Aadi Projects exists because good advice too often stops at the point where the difficult part begins.
+- [Sectors](https://www.aadiprojects.com/company/sectors): Ten sectors where trust, people and movement between India and the US often decide the result.
 
 ## Contact
-Email: team@aadiprojects.com — the single point of contact. Offices in India and the United States.
+- [Contact](https://www.aadiprojects.com/contact)
