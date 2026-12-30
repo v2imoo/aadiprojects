@@ -1,9 +1,9 @@
-@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Open Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/open-sans-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/open-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-500.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-600.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-700.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/poppins-800.woff2) format('woff2')}
+@font-face{font-family:'Open Sans';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/open-sans-400.woff2) format('woff2')}
+@font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/open-sans-600.woff2) format('woff2')}
 :root{--blue:#1E4DD8;--green:#0FA46F;--violet:#6C4DFF;--sun:#F5A623;--coral:#FF5A36;--ink:#0D2241;--ground:#FBFAF7;--muted:#5a6b82;--line:#ece9e2;
  --blue-t:#EAF0FF;--green-t:#E6F6EF;--violet-t:#F0ECFF;--sun-t:#FFF5E1;--coral-t:#FFEDE8}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -234,3 +234,17 @@ html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px}body{overflo
 @media(min-width:900px){.pg5{grid-template-columns:repeat(6,minmax(0,1fr))}.pg5 .pcard{grid-column:span 2}.pg5 .pcard:nth-child(n+4){grid-column:span 3}.pg5 .pcard:nth-child(n+4) .scene{max-width:400px;margin:auto}}
 .stmt2+.sec{padding-top:clamp(56px,7vw,92px)}
 .cgrid+.note,.map+.note,.steps+.prose,.pgrid+.cap2,.map+.cap2{margin-top:28px}
+
+body{color-scheme:light}
+/* EXPANDED EDITION */
+.sh2{margin-bottom:22px!important}
+.lf{border:1px solid var(--line);border-radius:22px;background:#fff;padding:26px}
+.lf-h{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-family:'Poppins';font-weight:700;font-size:clamp(12.5px,1.5vw,18px);padding-bottom:14px;border-bottom:2px solid var(--ink);margin-bottom:16px}
+.lf-r{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:10px}
+.lf-r a{border-radius:14px;padding:17px 20px;color:#fff;text-decoration:none;font-size:14.5px;line-height:1.4;transition:transform .18s}
+.lf-r a:hover{transform:translateY(-2px)}
+.lf-r b{font-family:'Poppins';font-weight:700;font-size:18px;display:block}
+@media(max-width:560px){.lf{padding:18px 14px}.lf-r a{padding:13px 12px}}
+.hero2 .btns a{white-space:nowrap}
+
+html{scroll-behavior:smooth}[id]{scroll-margin-top:90px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
